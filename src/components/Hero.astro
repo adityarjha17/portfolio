@@ -1,6 +1,6 @@
 ---
 const socials = [
-  { href: 'https://linkedin.com/in/adityarjha', label: 'LinkedIn' },
+  { href: 'https://www.linkedin.com/in/adityarjha/', label: 'LinkedIn' },
   { href: 'https://github.com/adityarjha17', label: 'GitHub' },
   { href: 'https://medium.com/@jha.aditya17', label: 'Medium' },
 ];
@@ -12,17 +12,19 @@ const socials = [
       <div class="intro">
         <picture>
           <source srcset="aditya.webp" type="image/webp" />
-          <img src="aditya.jpg" alt="Portrait of Aditya Jha" width="800" height="800" fetchpriority="high" />
+          <img src="aditya.jpg" alt="Aditya Jha, cloud and AI solutions architect in Bengaluru, India" width="800" height="800" fetchpriority="high" />
         </picture>
         <ul class="chips">
-          <li class="status"><span class="dot" aria-hidden="true"></span>Solutions Architect at MiPhi Semiconductors (Micromax × Phison JV) · Bengaluru</li>
+          <li class="status"><span class="dot" aria-hidden="true"></span>Solutions Architect at MiPhi Semiconductors (Micromax × Phison JV) · Bengaluru, India</li>
           <li class="status"><span class="dot" aria-hidden="true"></span>Architecting on-prem and cloud AI platforms</li>
           <li class="status"><span class="dot" aria-hidden="true"></span>AWS Certified</li>
         </ul>
       </div>
 
-      <h1>I turn AI and cloud ambitions into architecture that <span class="hl">actually runs.</span></h1>
-      <p class="lead name-line"><strong>Aditya Jha</strong> · Cloud and AI Solutions Architect</p>
+      <h1>
+        <span class="h1-name">Aditya Jha · Cloud and AI Solutions Architect in Bengaluru, India</span>
+        <span class="h1-tag">I turn AI and cloud ambitions into architecture that <span class="hl">actually runs.</span></span>
+      </h1>
       <p class="lead">
         Started as a platform engineer, now designing AI solutions end to end: requirements, architecture, sizing and
         delivery, with pre-sales and program management along the way.
@@ -102,10 +104,15 @@ const socials = [
     flex: 1 1 300px;
     min-width: 0;
   }
-  .name-line {
-    font-size: clamp(18px, 2.2vw, 21px);
-    color: var(--heading);
-    margin-bottom: -8px;
+  .h1-name {
+    display: block;
+    font-size: clamp(16px, 2vw, 19px);
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 10px;
+  }
+  .h1-tag {
+    display: block;
   }
   .dot {
     flex: 0 0 auto;

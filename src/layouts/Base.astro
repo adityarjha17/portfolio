@@ -17,28 +17,66 @@ const { title, description } = Astro.props;
     <meta name="description" content={description} />
     <meta name="theme-color" content="#0c1410" />
     <meta name="author" content="Aditya Jha" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:type" content="profile" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content="https://adityarjha.com/og.jpg" />
     <meta property="og:url" content="https://adityarjha.com/" />
+    <meta property="og:site_name" content="Aditya Jha" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Aditya Jha, Cloud and AI Solutions Architect, Bengaluru, India" />
     <meta name="twitter:image" content="https://adityarjha.com/og.jpg" />
+    <meta name="twitter:image:alt" content="Aditya Jha, Cloud and AI Solutions Architect, Bengaluru, India" />
     <link rel="canonical" href="https://adityarjha.com/" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <script type="application/ld+json" set:html={JSON.stringify({
       '@context': 'https://schema.org',
-      '@type': 'Person',
-      name: 'Aditya Jha',
-      url: 'https://adityarjha.com',
-      image: 'https://adityarjha.com/aditya.jpg',
-      jobTitle: 'Solutions Architect, Cloud and AI Infrastructure',
-      address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressCountry: 'IN' },
-      alumniOf: 'Kalinga Institute of Industrial Technology',
-      worksFor: { '@type': 'Organization', name: 'MiPhi Semiconductors' },
-      sameAs: ['https://linkedin.com/in/adityarjha', 'https://github.com/adityarjha17', 'https://medium.com/@jha.aditya17'],
+      '@graph': [
+        {
+          '@type': 'Person',
+          '@id': 'https://adityarjha.com/#person',
+          name: 'Aditya Jha',
+          url: 'https://adityarjha.com',
+          image: 'https://adityarjha.com/aditya.jpg',
+          email: 'mailto:hi@adityarjha.com',
+          jobTitle: 'Solutions Architect, Cloud and AI Infrastructure',
+          description:
+            'Cloud and AI solutions architect in Bengaluru, India, specialising in GPU cluster design, LLM inference sizing and AI pre-sales. AWS Certified AI Practitioner and AWS Certified Cloud Practitioner.',
+          knowsAbout: [
+            'GPU cluster design',
+            'LLM inference sizing',
+            'vLLM',
+            'Kubernetes',
+            'Amazon EKS',
+            'AWS',
+            'Terraform',
+            'Cloud vs on-prem TCO',
+            'AI pre-sales',
+            'AI infrastructure',
+          ],
+          address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressRegion: 'Karnataka', addressCountry: 'IN' },
+          alumniOf: { '@type': 'CollegeOrUniversity', name: 'Kalinga Institute of Industrial Technology (KIIT)' },
+          worksFor: { '@type': 'Organization', name: 'MiPhi Semiconductors' },
+          sameAs: [
+            'https://www.linkedin.com/in/adityarjha/',
+            'https://github.com/adityarjha17',
+            'https://medium.com/@jha.aditya17',
+          ],
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://adityarjha.com/#website',
+          name: 'Aditya Jha',
+          url: 'https://adityarjha.com',
+          inLanguage: 'en-IN',
+          publisher: { '@id': 'https://adityarjha.com/#person' },
+        },
+      ],
     })} />
 
     <!-- Pick the theme before the page paints, so it never flashes the wrong colours. -->
