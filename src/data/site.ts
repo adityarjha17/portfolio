@@ -3,7 +3,7 @@
 
 export const roles = [
   {
-    role: 'Solutions Architect (Pre-Sales)',
+    role: 'Solutions Architect',
     company: 'MiPhi Semiconductors',
     note: 'Micromax x Phison JV',
     dates: 'Feb 2026 → Present',
